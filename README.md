@@ -1,6 +1,6 @@
-# BringingAdventure2U.com — Michael Martin | The Shadow Maiden
+# BringingAdventure2U.com — Michael Jay Martin | The Shadow Maiden
 
-Official site for **Michael Martin** — Book Two of the **Obsidian Chronicles**.
+Official site for **Michael Jay Martin** — Book Two of the **Obsidian Chronicles**.
 
 **Live:** bringingadventure2u.com  
 **Book:** *The Shadow Maiden* — Kindle Aug 25, 2026 / Paperback Sept 1, 2026
@@ -21,4 +21,4 @@ Any static host works: GitHub Pages, Netlify, Vercel, Cloudflare Pages, GoDaddy.
 ### Edit
 Open `index.html` — all styles are inline in `<style>`, no build step needed.
 
-© 2026 Michael Martin • Bringing Adventure 2 U
+© 2026 Michael Jay Martin • Bringing Adventure 2 U
