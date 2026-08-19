@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Michael Martin | The Shadow Maiden — Bringing Adventure 2 U</title>
+<meta name="description" content="The Shadow Maiden — Book Two in the Obsidian Chronicles by Michael Martin. Shadows Rise. Secrets Burn. Destiny Waits. Kindle Aug 25, 2026 | Paperback Sept 1, 2026">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;800&family=Cinzel+Decorative:wght@400;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg: #0a0a12;
+  --bg-soft:#12101e;
+  --purple:#8b5cf6;
+  --purple-deep:#5b21b6;
+  --purple-glow:#a78bfa;
+  --gold:#c9a86a;
+  --gold-light:#e8d5a8;
+  --gold-dark:#8c6a2e;
+  --text:#e9e6f0;
+  --muted:#a8a3b8;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--text);overflow-x:hidden;line-height:1.6}
+a{text-decoration:none;color:inherit}
+img{display:block;max-width:100%}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(10,10,18,0.85);backdrop-filter:blur(12px);border-bottom:1px solid rgba(201,168,106,0.12)}
+.nav-inner{max-width:1280px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:14px 24px}
+.logo{font-family:'Cinzel Decorative',serif;font-weight:700;letter-spacing:0.08em;font-size:1.05rem;display:flex;align-items:center;gap:10px}
+.logo span{color:var(--gold)}
+.logo small{display:block;font-family:'Inter',sans-serif;font-weight:500;letter-spacing:0.22em;font-size:0.62rem;color:var(--muted);margin-top:2px}
+.logo-icon{width:32px;height:32px;border:1px solid rgba(201,168,106,0.4);display:grid;place-items:center;color:var(--gold);font-family:'Cinzel',serif}
+.nav-links{display:flex;gap:28px;align-items:center;font-size:0.78rem;letter-spacing:0.14em;text-transform:uppercase;font-weight:500;color:var(--muted)}
+.nav-links a:hover{color:var(--gold)}
+.nav-cta{background:linear-gradient(180deg,var(--gold),#9d7e3a);color:#0a0a12!important;padding:10px 18px;font-weight:700;letter-spacing:0.12em;border-radius:2px}
+.nav-cta:hover{filter:brightness(1.1)}
+.hamburger{display:none;background:none;border:none;color:var(--text);font-size:1.4rem}
+
+/* HERO - uses the banner image as texture */
+.hero{position:relative;min-height:88vh;display:grid;place-items:center;padding:110px 24px 60px;overflow:hidden;background:#070711}
+.hero::before{content:"";position:absolute;inset:0;background: radial-gradient(800px 500px at 70% 40%, rgba(139,92,246,0.18), transparent 70%), radial-gradient(600px 600px at 15% 85%, rgba(201,168,106,0.08), transparent 60%);z-index:1}
+.hero-bg{position:absolute;inset:0;z-index:0;opacity:0.95}
+.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:center top;filter:brightness(0.95) contrast(1.05)}
+.hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg, #0a0a12 0%, rgba(10,10,18,0.65) 42%, rgba(10,10,18,0.2) 68%, rgba(10,10,18,0.85) 100%), linear-gradient(180deg, rgba(10,10,18,0.55) 0%, rgba(10,10,18,0.12) 35%, rgba(10,10,18,0.92) 100%)}
+.hero-content{position:relative;z-index:2;max-width:1280px;width:100%;display:grid;grid-template-columns:1.05fr 0.85fr;gap:48px;align-items:center}
+.hero-left{padding-left:8px}
+.eyebrow{font-size:0.72rem;letter-spacing:0.22em;text-transform:uppercase;color:var(--gold);display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.eyebrow::before{content:"";width:28px;height:1px;background:var(--gold);opacity:0.7}
+.hero h1{font-family:'Cinzel',serif;font-weight:800;line-height:0.95;letter-spacing:0.04em}
+.hero h1 .the{font-size:clamp(1.4rem,2.2vw,1.9rem);font-weight:400;letter-spacing:0.28em;display:block;color:var(--gold-light);margin-bottom:6px}
+.hero h1 .shadow{font-size:clamp(2.4rem,5.5vw,4.2rem);background:linear-gradient(180deg, #f3e7c5 10%, #c9a86a 55%, #8c6a2e 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 2px 12px rgba(0,0,0,0.6))}
+.hero h1 .maiden{font-size:clamp(2.4rem,5.5vw,4.2rem);background:linear-gradient(180deg, #f3e7c5 10%, #c9a86a 55%, #8c6a2e 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero-subtitle{margin-top:18px;font-family:'Cormorant Garamond',serif;font-size:1.18rem;color:#d8d2e8;font-style:italic;letter-spacing:0.02em}
+.hero-subtitle strong{color:var(--purple-glow);font-style:normal;font-family:'Inter',sans-serif;letter-spacing:0.14em;text-transform:uppercase;font-size:0.78rem;font-weight:600}
+.divider{width:100%;max-width:520px;height:1px;background:linear-gradient(90deg,transparent, rgba(201,168,106,0.5), transparent);margin:18px 0;position:relative}
+.divider::after{content:"◆";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);color:var(--gold);font-size:0.6rem;background:var(--bg);padding:0 8px;box-shadow:0 0 12px rgba(139,92,246,0.4)}
+.release-cards{display:flex;gap:16px;margin-top:18px}
+.rcard{background:rgba(18,16,30,0.75);border:1px solid rgba(139,92,246,0.22);backdrop-filter:blur(8px);padding:14px 16px;display:flex;gap:14px;align-items:center;min-width:220px;border-radius:6px;position:relative;overflow:hidden}
+.rcard::before{content:"";position:absolute;inset:0;background:radial-gradient(400px 200px at 20% 0%, rgba(139,92,246,0.18), transparent 70%);pointer-events:none}
+.rcard-icon{width:44px;height:44px;border-radius:50%;border:1px solid rgba(167,139,250,0.5);display:grid;place-items:center;background:rgba(139,92,246,0.12);box-shadow:0 0 16px rgba(139,92,246,0.35);flex-shrink:0}
+.rcard-icon svg{width:22px;height:22px;fill:#c4b5fd}
+.rcard-label{font-size:0.72rem;letter-spacing:0.16em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.rcard-date{font-size:0.95rem;letter-spacing:0.08em;text-transform:uppercase;color:var(--purple-glow);font-weight:700;margin-top:2px}
+.hero-ctas{display:flex;gap:12px;margin-top:24px;flex-wrap:wrap}
+.btn{padding:13px 22px;font-size:0.78rem;letter-spacing:0.14em;text-transform:uppercase;font-weight:700;border-radius:2px;cursor:pointer;transition:all .2s;border:1px solid transparent;display:inline-flex;align-items:center;gap:8px}
+.btn-primary{background:linear-gradient(180deg, #f1dca0, #c9a86a 55%, #9d7e3a);color:#0d0a14;border-color:rgba(201,168,106,0.5);box-shadow:0 8px 24px rgba(0,0,0,0.4), 0 0 18px rgba(201,168,106,0.22)}
+.btn-primary:hover{transform:translateY(-1px);filter:brightness(1.08)}
+.btn-ghost{background:rgba(255,255,255,0.06);color:var(--text);border-color:rgba(255,255,255,0.14);backdrop-filter:blur(6px)}
+.btn-ghost:hover{background:rgba(255,255,255,0.10);border-color:rgba(201,168,106,0.3)}
+.tagline{margin-top:22px;font-size:0.72rem;letter-spacing:0.26em;text-transform:uppercase;color:rgba(255,255,255,0.55);font-weight:500}
+
+/* Hero Right - Book */
+.hero-right{display:flex;justify-content:center;align-items:center;position:relative}
+.book-wrap{position:relative;filter:drop-shadow(0 28px 50px rgba(0,0,0,0.65)) drop-shadow(0 0 40px rgba(139,92,246,0.22))}
+.book-wrap img{width:min(420px, 38vw);min-width:260px;border-radius:4px;transform:perspective(1200px) rotateY(-12deg) rotateX(4deg);transition:transform .6s ease;box-shadow: -12px 0 30px rgba(0,0,0,0.45);}
+.book-wrap:hover img{transform:perspective(1200px) rotateY(-6deg) rotateX(2deg) translateY(-6px)}
+.glow{position:absolute;inset:-30px;background:radial-gradient(500px 400px at 50% 40%, rgba(139,92,246,0.22), transparent 70%);z-index:-1;filter:blur(12px)}
+.countdown{position:absolute;bottom:-18px;left:50%;transform:translateX(-50%);background:rgba(12,10,22,0.92);border:1px solid rgba(201,168,106,0.28);padding:10px 14px;display:flex;gap:10px;align-items:center;backdrop-filter:blur(10px);border-radius:6px;white-space:nowrap;box-shadow:0 10px 30px rgba(0,0,0,0.5)}
+.countdown-label{font-size:0.62rem;letter-spacing:0.16em;text-transform:uppercase;color:var(--gold);font-weight:700;line-height:1}
+.countdown-time{display:flex;gap:8px}
+.cd-box{text-align:center;min-width:38px}
+.cd-num{font-family:'Cinzel',serif;font-weight:700;color:var(--text);font-size:1.05rem;line-height:1}
+.cd-unit{font-size:0.52rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--muted)}
+.cd-sep{color:var(--gold);opacity:0.6;margin-top:2px}
+
+/* SECTIONS */
+section{padding:72px 24px}
+.container{max-width:1120px;margin:0 auto}
+.section-eyebrow{font-size:0.68rem;letter-spacing:0.22em;text-transform:uppercase;color:var(--gold);text-align:center;display:flex;align-items:center;justify-content:center;gap:12px;margin-bottom:12px}
+.section-eyebrow::before,.section-eyebrow::after{content:"";width:28px;height:1px;background:rgba(201,168,106,0.4)}
+.section-title{font-family:'Cinzel',serif;font-size:clamp(1.7rem,3vw,2.4rem);text-align:center;color:var(--text);letter-spacing:0.06em;line-height:1.15}
+.section-title em{font-family:'Cormorant Garamond',serif;font-weight:300;font-style:italic;color:var(--purple-glow);letter-spacing:0.02em}
+.section-desc{max-width:640px;margin:14px auto 0;text-align:center;color:var(--muted);font-size:0.95rem}
+
+/* ABOUT BOOK */
+.about{background:linear-gradient(180deg, #0a0a12 0%, #0f0d1a 100%);border-top:1px solid rgba(139,92,246,0.08)}
+.about-grid{display:grid;grid-template-columns:1.15fr 0.85fr;gap:48px;align-items:center;margin-top:42px}
+.about-copy h3{font-family:'Cinzel',serif;font-size:1.35rem;color:var(--gold-light);margin-bottom:12px;letter-spacing:0.04em}
+.about-copy p{color:#c9c5d6;font-size:0.96rem;margin-bottom:14px}
+.about-copy p strong{color:var(--text)}
+.quote{border-left:2px solid rgba(201,168,106,0.4);padding:12px 18px;background:rgba(201,168,106,0.06);margin:18px 0;border-radius:0 6px 6px 0}
+.quote p{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.08rem;color:#e8dcc0;margin:0}
+.details-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
+.detail{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.06);padding:14px;border-radius:6px}
+.detail-label{font-size:0.62rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.detail-value{font-size:0.92rem;color:var(--text);margin-top:4px;font-weight:500}
+.detail-value.highlight{color:var(--gold)}
+.about-visual{position:relative}
+.about-visual img{border-radius:8px;border:1px solid rgba(201,168,106,0.18);box-shadow:0 20px 50px rgba(0,0,0,0.5)}
+.floating-badge{position:absolute;top:-14px;right:-14px;background:linear-gradient(180deg, #1a1530, #0f0d1e);border:1px solid rgba(201,168,106,0.3);padding:12px 14px;border-radius:8px;box-shadow:0 12px 30px rgba(0,0,0,0.5);text-align:center}
+.floating-badge .big{font-family:'Cinzel',serif;font-weight:700;color:var(--gold);font-size:1.2rem;line-height:1}
+.floating-badge .small{font-size:0.62rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--muted)}
+
+/* SERIES */
+.series{background:var(--bg-soft);position:relative;overflow:hidden}
+.series::before{content:"";position:absolute;inset:0;background:radial-gradient(700px 400px at 50% 0%, rgba(139,92,246,0.08), transparent 70%);pointer-events:none}
+.timeline{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:40px;position:relative}
+.timeline::before{content:"";position:absolute;left:50%;top:24px;bottom:24px;width:1px;background:linear-gradient(180deg, transparent, rgba(201,168,106,0.25), transparent);transform:translateX(-50%)}
+.book-card{background:rgba(10,10,18,0.7);border:1px solid rgba(255,255,255,0.06);border-radius:10px;overflow:hidden;display:flex;flex-direction:column;position:relative;backdrop-filter:blur(8px)}
+.book-card.featured{border-color:rgba(201,168,106,0.28);box-shadow:0 0 0 1px rgba(201,168,106,0.12), 0 20px 50px rgba(0,0,0,0.4)}
+.book-card.featured::after{content:"NOW AVAILABLE FOR PRE-ORDER";position:absolute;top:14px;right:-28px;background:linear-gradient(90deg, var(--gold), #9d7e3a);color:#0a0a12;font-size:0.62rem;letter-spacing:0.12em;font-weight:800;padding:6px 32px;transform:rotate(8deg);box-shadow:0 4px 12px rgba(0,0,0,0.3)}
+.card-top{display:flex;gap:18px;padding:20px}
+.card-cover{width:120px;flex-shrink:0}
+.card-cover img{border-radius:4px;box-shadow:0 8px 20px rgba(0,0,0,0.45)}
+.card-cover.placeholder{aspect-ratio:2/3;background:linear-gradient(180deg, #1a1730, #0d0c15);border:1px dashed rgba(201,168,106,0.25);display:grid;place-items:center;border-radius:4px;color:var(--muted);font-size:0.7rem;letter-spacing:0.12em;text-transform:uppercase;text-align:center;padding:10px}
+.card-info h4{font-family:'Cinzel',serif;font-size:1.05rem;color:var(--text);line-height:1.2}
+.card-info .series-label{font-size:0.66rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--gold);margin-bottom:6px;font-weight:600}
+.card-info p{font-size:0.86rem;color:var(--muted);margin-top:8px;line-height:1.5}
+.card-meta{display:flex;gap:12px;margin-top:12px;flex-wrap:wrap}
+.meta-pill{font-size:0.68rem;letter-spacing:0.08em;text-transform:uppercase;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.08);padding:5px 8px;border-radius:20px;color:var(--muted)}
+.meta-pill.gold{background:rgba(201,168,106,0.12);border-color:rgba(201,168,106,0.22);color:var(--gold-light)}
+.card-actions{margin-top:auto;padding:16px 20px;border-top:1px solid rgba(255,255,255,0.06);display:flex;gap:10px;flex-wrap:wrap}
+.btn-sm{padding:9px 14px;font-size:0.72rem;letter-spacing:0.1em;text-transform:uppercase;font-weight:700;border-radius:2px;cursor:pointer;border:1px solid transparent;flex:1;text-align:center;justify-content:center;display:inline-flex;align-items:center}
+.btn-sm-primary{background:linear-gradient(180deg, var(--gold), #9d7e3a);color:#0a0a12}
+.btn-sm-ghost{background:transparent;color:var(--muted);border-color:rgba(255,255,255,0.12)}
+.btn-sm-ghost:hover{color:var(--text);border-color:rgba(201,168,106,0.3)}
+
+/* AUTHOR */
+.author{background:linear-gradient(180deg, #0f0d1a, #0a0a12);border-top:1px solid rgba(255,255,255,0.06)}
+.author-grid{display:grid;grid-template-columns:320px 1fr;gap:42px;align-items:center;margin-top:36px}
+.author-photo{position:relative}
+.author-photo img{border-radius:8px;aspect-ratio:4/5;object-fit:cover;border:1px solid rgba(201,168,106,0.22);filter:grayscale(0.15) contrast(1.05)}
+.author-photo::after{content:"";position:absolute;inset:0;border-radius:8px;box-shadow:inset 0 0 0 1px rgba(255,255,255,0.06);pointer-events:none}
+.author-badge{position:absolute;bottom:-12px;left:50%;transform:translateX(-50%);background:rgba(18,16,30,0.95);border:1px solid rgba(201,168,106,0.25);padding:8px 14px;border-radius:20px;white-space:nowrap;display:flex;align-items:center;gap:8px;backdrop-filter:blur(8px)}
+.author-badge span{width:8px;height:8px;background:#22c55e;border-radius:50%;box-shadow:0 0 8px rgba(34,197,94,0.6)}
+.author-copy h3{font-family:'Cinzel',serif;font-size:1.6rem;color:var(--text)}
+.author-copy .role{color:var(--gold);letter-spacing:0.14em;text-transform:uppercase;font-size:0.72rem;font-weight:600;margin-bottom:12px}
+.author-copy p{color:#c9c5d6;font-size:0.95rem;margin-bottom:12px}
+.socials{display:flex;gap:10px;margin-top:14px}
+.socials a{width:36px;height:36px;border-radius:50%;border:1px solid rgba(255,255,255,0.12);display:grid;place-items:center;color:var(--muted);font-size:0.8rem}
+.socials a:hover{border-color:var(--gold);color:var(--gold)}
+
+/* PREORDER / NEWSLETTER */
+.preorder{background:linear-gradient(135deg, #120f1f 0%, #1a1540 50%, #0f0d1a 100%);position:relative;overflow:hidden;border-top:1px solid rgba(139,92,246,0.15);border-bottom:1px solid rgba(139,92,246,0.15)}
+.preorder::before{content:"";position:absolute;inset:0;background:radial-gradient(600px 400px at 20% 40%, rgba(139,92,246,0.18), transparent 70%), radial-gradient(500px 300px at 85% 80%, rgba(201,168,106,0.08), transparent 70%)}
+.preorder-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.1fr 0.9fr;gap:36px;align-items:center}
+.preorder h3{font-family:'Cinzel',serif;font-size:clamp(1.5rem,2.8vw,2.1rem);line-height:1.15}
+.preorder h3 span{color:var(--gold)}
+.preorder p{color:var(--muted);margin-top:10px;font-size:0.95rem}
+.options{margin-top:20px;display:grid;gap:12px}
+.option{display:flex;align-items:center;justify-content:space-between;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.08);padding:14px 16px;border-radius:8px;backdrop-filter:blur(8px)}
+.option-left{display:flex;gap:12px;align-items:center}
+.option-icon{width:40px;height:40px;border-radius:8px;background:rgba(255,255,255,0.06);display:grid;place-items:center;border:1px solid rgba(255,255,255,0.08)}
+.option-label{font-weight:600;font-size:0.92rem}
+.option-sub{font-size:0.78rem;color:var(--muted)}
+.newsletter-box{background:rgba(10,10,18,0.7);border:1px solid rgba(201,168,106,0.18);padding:22px;border-radius:10px;backdrop-filter:blur(10px)}
+.newsletter-box h4{font-family:'Cinzel',serif;font-size:1.1rem;color:var(--gold-light)}
+.newsletter-box p{font-size:0.86rem;color:var(--muted);margin-top:6px}
+.form{display:flex;gap:8px;margin-top:16px}
+.form input{flex:1;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);padding:12px 14px;border-radius:4px;color:var(--text);font-size:0.9rem;outline:none}
+.form input::placeholder{color:var(--muted)}
+.form input:focus{border-color:var(--gold)}
+.form button{background:linear-gradient(180deg, var(--gold), #9d7e3a);color:#0a0a12;border:none;padding:12px 18px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;font-size:0.78rem;border-radius:4px;cursor:pointer;white-space:nowrap}
+.legal{font-size:0.68rem;color:var(--muted);margin-top:10px;opacity:0.7}
+
+/* FOOTER */
+footer{background:#060610;border-top:1px solid rgba(255,255,255,0.06);padding:36px 24px 24px}
+.footer-inner{max-width:1120px;margin:0 auto;display:grid;grid-template-columns:1.4fr 0.8fr 0.8fr;gap:32px}
+.footer-brand h5{font-family:'Cinzel Decorative',serif;letter-spacing:0.08em}
+.footer-brand p{color:var(--muted);font-size:0.86rem;margin-top:8px;max-width:340px}
+.footer-col h6{font-size:0.7rem;letter-spacing:0.16em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+.footer-col a{display:block;color:var(--muted);font-size:0.86rem;margin-bottom:8px}
+.footer-col a:hover{color:var(--text)}
+.copy{max-width:1120px;margin:24px auto 0;padding-top:18px;border-top:1px solid rgba(255,255,255,0.06);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;color:var(--muted);font-size:0.78rem}
+.copy a{color:var(--muted);text-decoration:underline;text-underline-offset:3px}
+
+/* MOBILE */
+@media(max-width:920px){
+  .hero-content{grid-template-columns:1fr;gap:32px}
+  .hero-right{order:-1}
+  .book-wrap img{width:280px;transform:none}
+  .book-wrap:hover img{transform:translateY(-4px)}
+  .hero-bg::after{background:linear-gradient(180deg, rgba(10,10,18,0.2) 0%, rgba(10,10,18,0.78) 55%, rgba(10,10,18,0.98) 100%)}
+  .about-grid{grid-template-columns:1fr}
+  .about-visual{order:-1}
+  .timeline{grid-template-columns:1fr}
+  .timeline::before{display:none}
+  .author-grid{grid-template-columns:1fr}
+  .preorder-inner{grid-template-columns:1fr}
+  .footer-inner{grid-template-columns:1fr}
+  .nav-links{display:none}
+  .hamburger{display:block}
+  .release-cards{flex-direction:column}
+}
+@media(max-width:520px){
+  .countdown{position:static;transform:none;margin-top:16px;justify-content:center;width:100%}
+  .hero{padding-top:84px}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="#" class="logo">
+      <div class="logo-icon">B</div>
+      <div>BRINGING<span> ADVENTURE 2 U</span> <small>Michael Martin • Fantasy Author</small></div>
+    </a>
+    <div class="nav-links">
+      <a href="#book">The Book</a>
+      <a href="#series">Series</a>
+      <a href="#author">Author</a>
+      <a href="#preorder">Pre-Order</a>
+      <a href="#preorder" class="nav-cta">Get The Book →</a>
+    </div>
+    <button class="hamburger" onclick="document.querySelector('.nav-links').style.display=document.querySelector('.nav-links').style.display==='flex'?'none':'flex'; document.querySelector('.nav-links').style.flexDirection='column';document.querySelector('.nav-links').style.position='absolute';document.querySelector('.nav-links').style.top='64px';document.querySelector('.nav-links').style.right='24px';document.querySelector('.nav-links').style.background='rgba(10,10,18,0.96)';document.querySelector('.nav-links').style.padding='16px';document.querySelector('.nav-links').style.border='1px solid rgba(201,168,106,0.2)';document.querySelector('.nav-links').style.borderRadius='8px'">☰</button>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="hero-bg"><img src="assets/cover-banner.jpg" alt="The Shadow Maiden banner"></div>
+  <div class="hero-content">
+    <div class="hero-left">
+      <div class="eyebrow">Book Two • Obsidian Chronicles</div>
+      <h1>
+        <span class="the">THE</span>
+        <span class="shadow">SHADOW</span>
+        <span class="maiden">MAIDEN</span>
+      </h1>
+      <div class="hero-subtitle">The second book in the <strong>Obsidian Chronicles</strong> by Michael Martin</div>
+      <div class="divider"></div>
+
+      <div class="release-cards">
+        <div class="rcard">
+          <div class="rcard-icon">
+            <!-- Kindle icon -->
+            <svg viewBox="0 0 24 24"><path d="M6 3a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2H6zm0 2h12v14H6V5zm2 2v1h8V7H8zm0 3v1h8v-1H8zm0 3v1h5v-1H8z"/></svg>
+          </div>
+          <div>
+            <div class="rcard-label">Kindle —</div>
+            <div class="rcard-date">August 25, 2026</div>
+          </div>
+        </div>
+        <div class="rcard">
+          <div class="rcard-icon">
+            <svg viewBox="0 0 24 24"><path d="M6 4a3 3 0 0 0-3 3v11a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1V7a3 3 0 0 0-3-3H6zm0 2h10a1 1 0 0 1 1 1v11H7V7a1 1 0 0 1 1-1zm-2 2.5V17H5V8.5h1zM12 7l-1 9h1l1-9h-1z"/></svg>
+          </div>
+          <div>
+            <div class="rcard-label">Paperback —</div>
+            <div class="rcard-date">September 1, 2026</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-ctas">
+        <a href="#preorder" class="btn btn-primary">Pre-Order Kindle — Aug 25 ▸</a>
+        <a href="#series" class="btn btn-ghost">Explore the Series</a>
+      </div>
+      <div class="tagline">Shadows Rise. Secrets Burn. Destiny Waits.</div>
+    </div>
+
+    <div class="hero-right">
+      <div class="book-wrap">
+        <div class="glow"></div>
+        <img src="assets/book-cover.jpg" alt="The Shadow Maiden by Michael Martin - Book Cover" style="object-fit:cover; object-position:top; aspect-ratio:2/3; border:1px solid rgba(201,168,106,0.25)">
+        <div class="countdown" id="countdown">
+          <div class="countdown-label">Kindle<br>launches in</div>
+          <div class="countdown-time" id="countdown-time">
+            <div class="cd-box"><div class="cd-num" id="cd-d">07</div><div class="cd-unit">Days</div></div>
+            <div class="cd-sep">:</div>
+            <div class="cd-box"><div class="cd-num" id="cd-h">00</div><div class="cd-unit">Hrs</div></div>
+            <div class="cd-sep">:</div>
+            <div class="cd-box"><div class="cd-num" id="cd-m">00</div><div class="cd-unit">Min</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="book">
+  <div class="container">
+    <div class="section-eyebrow">Inside the Book</div>
+    <h2 class="section-title">Darkness has a <em>new heir.</em></h2>
+    <p class="section-desc">The Obsidian Chronicles continue. After the shattering events of Book One, the realm trembles on the edge of shadow — and one maiden must decide whether to embrace the power that hunts her or be consumed by it.</p>
+
+    <div class="about-grid">
+      <div class="about-copy">
+        <h3>Shadows Rise. Secrets Burn.</h3>
+        <p><strong>The Shadow Maiden awakens.</strong> Bound by an ancient obsidian pact and haunted by whispers from the Temple, she walks a knife’s edge between light and abyss. With spider-silken shadows at her back and a violet flame burning in her chest, her destiny is no longer her own.</p>
+        <p>Allies become enemies. Temples crumble. And deep beneath the Obsidian spires, something long buried begins to stir — something that remembers her name.</p>
+        <div class="quote">
+          <p>“For fans of dark epic fantasy, intricate magic, and heroines who refuse to kneel — The Shadow Maiden will pull you under and not let go.”</p>
+        </div>
+        <div class="details-grid">
+          <div class="detail"><div class="detail-label">Series</div><div class="detail-value highlight">Obsidian Chronicles — Book 2</div></div>
+          <div class="detail"><div class="detail-label">Author</div><div class="detail-value">Michael Martin</div></div>
+          <div class="detail"><div class="detail-label">Kindle Release</div><div class="detail-value highlight">August 25, 2026</div></div>
+          <div class="detail"><div class="detail-label">Paperback</div><div class="detail-value highlight">September 1, 2026</div></div>
+          <div class="detail"><div class="detail-label">Genre</div><div class="detail-value">Dark Fantasy / Epic Fantasy</div></div>
+          <div class="detail"><div class="detail-label">Publisher</div><div class="detail-value">Bringing Adventure 2 U</div></div>
+        </div>
+      </div>
+      <div class="about-visual">
+        <img src="assets/book-cover.jpg" alt="The Shadow Maiden close-up">
+        <div class="floating-badge">
+          <div class="big">Book II</div>
+          <div class="small">Obsidian Chronicles</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="series" id="series">
+  <div class="container">
+    <div class="section-eyebrow">The Obsidian Chronicles</div>
+    <h2 class="section-title">Where <em>shadow</em> began</h2>
+    <p class="section-desc">Begin the journey or continue it — each book stands as a complete adventure, but together they weave a destiny forged in obsidian and starlight.</p>
+
+    <div class="timeline">
+      <!-- Book 1 placeholder -->
+      <div class="book-card">
+        <div class="card-top">
+          <div class="card-cover placeholder">
+            <div>
+              <div style="font-family:'Cinzel',serif;font-size:1.1rem;color:var(--gold);letter-spacing:0.08em;margin-bottom:6px">BOOK I</div>
+              <div>Cover<br>Reveal Soon</div>
+            </div>
+          </div>
+          <div class="card-info">
+            <div class="series-label">Obsidian Chronicles • Book One</div>
+            <h4>The Obsidian Temple</h4>
+            <p>The beginning. A forgotten temple, a forbidden power, and a choice that will echo through generations.</p>
+            <div class="card-meta">
+              <span class="meta-pill">Available Now</span>
+              <span class="meta-pill">Kindle + Paperback</span>
+            </div>
+          </div>
+        </div>
+        <div class="card-actions">
+          <a href="#preorder" class="btn-sm btn-sm-ghost">Learn More</a>
+          <a href="#preorder" class="btn-sm btn-sm-primary">Get Book One</a>
+        </div>
+      </div>
+
+      <!-- Book 2 featured -->
+      <div class="book-card featured">
+        <div class="card-top">
+          <div class="card-cover"><img src="assets/book-cover.jpg" alt="The Shadow Maiden"></div>
+          <div class="card-info">
+            <div class="series-label">Obsidian Chronicles • Book Two — NEW</div>
+            <h4>The Shadow Maiden</h4>
+            <p>Shadows rise and secrets burn. The Maiden must master the darkness within before it masters her.</p>
+            <div class="card-meta">
+              <span class="meta-pill gold">Kindle — Aug 25, 2026</span>
+              <span class="meta-pill gold">Paperback — Sept 1, 2026</span>
+            </div>
+          </div>
+        </div>
+        <div class="card-actions">
+          <a href="#preorder" class="btn-sm btn-sm-ghost">Read Excerpt</a>
+          <a href="#preorder" class="btn-sm btn-sm-primary">Pre-Order Now</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="author" id="author">
+  <div class="container">
+    <div class="section-eyebrow">Meet the Author</div>
+    <h2 class="section-title" style="text-align:left">Michael Martin</h2>
+    <div class="author-grid">
+      <div class="author-photo">
+        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&h=750&fit=crop&crop=face&auto=format" alt="Michael Martin - Author">
+        <div class="author-badge"><span></span><div style="font-size:0.68rem;letter-spacing:0.12em;text-transform:uppercase;font-weight:700">Writing Adventure Daily</div></div>
+      </div>
+      <div class="author-copy">
+        <div class="role">Author of the Obsidian Chronicles • Bringing Adventure 2 U</div>
+        <p>Michael Martin writes dark, adventurous fantasy for readers who crave worlds that feel ancient, magic that has a cost, and characters who find light in the deepest shadows.</p>
+        <p>When he's not charting the halls of the Obsidian Temple or following the Shadow Maiden into the unknown, he's bringing adventure to readers everywhere — from Weslaco, Texas to worlds beyond our own.</p>
+        <p style="font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--gold-light)">“I wanted to write the kind of fantasy I loved as a kid — the one you stay up too late to finish.” — Michael Martin</p>
+        <div class="socials">
+          <a href="#" title="Website">⌖</a>
+          <a href="#" title="Amazon">a</a>
+          <a href="#" title="Facebook">f</a>
+          <a href="#" title="Instagram">◎</a>
+          <a href="#" title="Email">✉</a>
+        </div>
+        <div style="margin-top:18px;display:flex;gap:10px;flex-wrap:wrap">
+          <a href="#preorder" class="btn btn-ghost" style="padding:10px 18px">Contact Michael</a>
+          <a href="#series" class="btn btn-primary" style="padding:10px 18px">Browse All Books</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="preorder" id="preorder">
+  <div class="container preorder-inner">
+    <div>
+      <div class="section-eyebrow" style="justify-content:flex-start;margin-bottom:10px">Bringing Adventure 2 U</div>
+      <h3>Be first when<br><span>shadows rise.</span></h3>
+      <p>Kindle launches <strong style="color:var(--text)">August 25</strong> — just days away. Paperback follows <strong style="color:var(--text)">September 1</strong>. Pre-order now or join the launch list for exclusive excerpts, cover reveals, and a free bonus chapter.</p>
+
+      <div class="options">
+        <div class="option">
+          <div class="option-left">
+            <div class="option-icon" style="color:#f59e0b">K</div>
+            <div>
+              <div class="option-label">Kindle Edition</div>
+              <div class="option-sub">Releases Aug 25, 2026 • Pre-order on Amazon</div>
+            </div>
+          </div>
+          <a href="#" class="btn btn-primary" style="padding:9px 14px;font-size:0.72rem" onclick="alert('Link your Amazon KDP pre-order URL here!');return false">Pre-Order</a>
+        </div>
+        <div class="option">
+          <div class="option-left">
+            <div class="option-icon">◧</div>
+            <div>
+              <div class="option-label">Paperback</div>
+              <div class="option-sub">Releases Sept 1, 2026 • Amazon + Local Stores</div>
+            </div>
+          </div>
+          <a href="#" class="btn btn-ghost" style="padding:9px 14px;font-size:0.72rem" onclick="alert('Add paperback pre-order/distribution link here!');return false">Notify Me</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="newsletter-box">
+      <h4>Join the Adventure List</h4>
+      <p>Get launch day reminders, a free Obsidian Chronicles starter map, and never miss a release.</p>
+      <form class="form" onsubmit="event.preventDefault(); this.innerHTML='<div style=\'color:var(--gold);font-weight:700\'>✓ You\'re on the list! Check your email.</div>'">
+        <input type="email" placeholder="Your email address" required>
+        <button type="submit">Join Free →</button>
+      </form>
+      <div class="legal">No spam. Unsubscribe anytime. We’ll only email about new releases and adventure updates.</div>
+      <div style="margin-top:14px;padding:12px;background:rgba(201,168,106,0.08);border:1px solid rgba(201,168,106,0.15);border-radius:6px;display:flex;gap:10px;align-items:center">
+        <div style="width:32px;height:32px;border-radius:50%;background:var(--gold);color:#0a0a12;display:grid;place-items:center;font-weight:800">✓</div>
+        <div style="font-size:0.82rem"><strong style="color:var(--gold-light)">BringingAdventure2U.com</strong><br><span style="color:var(--muted)">Official home of Michael Martin’s fantasy worlds</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <h5 style="font-family:'Cinzel Decorative',serif;color:var(--gold)">BRINGING ADVENTURE 2 U</h5>
+      <p>Home of Michael Martin and the Obsidian Chronicles. Fantasy that pulls you under — and brings you back changed.</p>
+      <p style="margin-top:10px;font-size:0.78rem;color:var(--gold);letter-spacing:0.1em;text-transform:uppercase">The Shadow Maiden • Book Two • Aug 25 (Kindle) • Sept 1 (Paperback)</p>
+    </div>
+    <div class="footer-col">
+      <h6>Explore</h6>
+      <a href="#book">The Shadow Maiden</a>
+      <a href="#series">Obsidian Chronicles</a>
+      <a href="#author">About Michael Martin</a>
+      <a href="#preorder">Pre-Order</a>
+    </div>
+    <div class="footer-col">
+      <h6>Connect</h6>
+      <a href="#">Amazon Author Page</a>
+      <a href="#">Newsletter</a>
+      <a href="#">Contact</a>
+      <a href="mailto:hello@bringingadventure2u.com">hello@bringingadventure2u.com</a>
+    </div>
+  </div>
+  <div class="copy">
+    <div>© 2026 Michael Martin • Bringing Adventure 2 U • All rights reserved. • Weslaco, TX</div>
+    <div>Cover art & design • <a href="#">Privacy</a> • <a href="#">Terms</a></div>
+  </div>
+</footer>
+
+<script>
+// Countdown to Kindle launch: Aug 25, 2026 00:00 America/Chicago
+const target = new Date('2026-08-25T00:00:00-05:00').getTime();
+function updateCountdown(){
+  const now = Date.now();
+  const diff = target - now;
+  if(diff <= 0){
+    document.getElementById('countdown-time').innerHTML = '<div style="color:var(--gold);font-weight:800;letter-spacing:0.1em">OUT NOW! 🎉</div>';
+    return;
+  }
+  const d = Math.floor(diff / (1000*60*60*24));
+  const h = Math.floor((diff % (1000*60*60*24))/(1000*60*60));
+  const m = Math.floor((diff % (1000*60*60))/(1000*60));
+  document.getElementById('cd-d').textContent = String(d).padStart(2,'0');
+  document.getElementById('cd-h').textContent = String(h).padStart(2,'0');
+  document.getElementById('cd-m').textContent = String(m).padStart(2,'0');
+}
+updateCountdown();
+setInterval(updateCountdown, 60000);
+
+// Smooth header shadow on scroll
+window.addEventListener('scroll', ()=>{
+  document.querySelector('nav').style.boxShadow = window.scrollY>10 ? '0 6px 24px rgba(0,0,0,0.4)' : 'none';
+});
+</script>
+</body>
+</html>
